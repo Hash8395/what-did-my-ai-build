@@ -4,6 +4,8 @@ Every important claim in a "What Did My AI Build?" session carries an evidence l
 proof. This file defines the vocabulary and the phrasing so the output stays honest,
 comparable and defensible.
 
+*Updated 2026-11-24 (V1.1).*
+
 ## Levels
 
 | Level | Definition | What qualifies as proof |

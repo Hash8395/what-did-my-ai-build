@@ -5,6 +5,7 @@ license: MIT
 compatibility: opencode
 metadata:
   version: 1.1.0
+  updated: 2026-11-24
   audience: developers, tech leads, managers, clients
   mode: read-only
 ---
