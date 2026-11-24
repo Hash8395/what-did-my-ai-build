@@ -68,6 +68,32 @@ est livrée, la branche n'étant pas mergée dans la branche principale.
 « code présent » de « fonctionnalité livrée ». Il produit des constats vérifiables
 (`path`, commits) au lieu d'un résumé plausible.
 
+## Retour d'expérience — première session réelle (zerovuln, 2026-11-24)
+
+Une session complète a été menée avec la V1.0. Structure conforme au template : carte,
+statuts de fonctionnalités, historique avec limites, questions ciblées, 5 actions.
+Le fond était juste (relay absent, Windows partiel, écarts G-13/G-14).
+
+Mais la re-vérification des nombres a révélé quatre dérives :
+
+| Affirmation V1.0 | Réalité | Cause |
+|---|---|---|
+| 36 ADR | 32 | nombre repris sans recompter |
+| 21 écrans | 19 pages | unité floue, estimation |
+| 62 opérations | 63 OperationID distincts (66 occurrences) | occurrences au lieu d'items distincts |
+| `server.go:88-104` pour `/healthz` | routes en 80-90 | plage citée de mémoire |
+
+Correctif appliqué en **V1.1** :
+
+- règle non négociable n°9 — « les chiffres sont des preuves » ;
+- section « Chiffres : compter, pas estimer » dans `SKILL.md` ;
+- section « Numbers » dans `references/evidence-format.md`, avec les commandes
+  canoniques par type de comptage ;
+- question n°6 ajoutée à la checklist de rétrogradation.
+
+Leçon : un audit crédible n'est pas un audit plausible. Un seul chiffre faux fait douter
+de tout le reste, même quand l'analyse est bonne.
+
 ## Limites connues
 
 - Analyse statique uniquement : aucun test du projet analysé n'est exécuté par défaut.
@@ -78,7 +104,7 @@ est livrée, la branche n'étant pas mergée dans la branche principale.
 
 ## Prochaines étapes
 
-1. Utiliser le skill sur zerovuln en session complète et confronter la restitution au brief.
+1. Rejouer la session sur zerovuln avec la V1.1 et vérifier que chaque nombre est reproductible.
 2. Tester sur un second dépôt dont l'historique est connu, pour valider la phase « reconstituer ».
 3. Ajouter, seulement si l'usage le justifie, une annexe « sécurité » et une annexe
    « dépendances » dans `references/`.

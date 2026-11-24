@@ -4,7 +4,7 @@ description: Interactive, read-only audit that reconstructs what an AI agent (or
 license: MIT
 compatibility: opencode
 metadata:
-  version: 1.0.0
+  version: 1.1.0
   audience: developers, tech leads, managers, clients
   mode: read-only
 ---
@@ -40,6 +40,10 @@ months ago. It never pretends to know the history it cannot prove.
 7. **Stay concise.** Default output is 1–2 pages. Annexes only on request.
 8. **Ask, don't dump.** One concrete finding, one useful question, two or three proposed
    investigations. Let the user choose the depth.
+9. **Numbers are evidence too.** Every count you state (operations, screens, migrations,
+   tests, ADRs, TODOs) must come from a command you actually ran, counting **distinct
+   items** — never occurrences of a string, never an estimate. Keep the command in the
+   ledger; show it on request.
 
 ## The loop
 
@@ -182,6 +186,17 @@ Rules of use:
 - A claim without proof is downgraded or removed.
 - Absence of evidence is stated as such: "aucun test ne couvre ce parcours" ≠ "ce parcours est cassé".
 - Confidence is about the evidence, not about the user's skill.
+
+### Chiffres : compter, pas estimer
+
+Every number in the restitution is a claim. Before writing it:
+
+1. Run the command that produces it (see `references/evidence-format.md` → "Numbers").
+2. Count **distinct** items (`sort -u`), not raw string occurrences.
+3. Name the unit when two counts are plausible (`pages` vs `écrans`, `routes` vs `opérations`).
+4. Never round, never reuse a number from a note or a README.
+
+A number without a command is an `Indice`, not `Confirmé`.
 
 Full format and examples: `references/evidence-format.md`.
 
