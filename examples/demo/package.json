@@ -1,0 +1,17 @@
+{
+  "name": "tasklite",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Tiny task API used as a demo target for What Did My AI Build?",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
