@@ -63,8 +63,11 @@ Never block the session on non-blocking details: pick the simplest option and sa
 Inventory the sources actually available, then the sources that are missing.
 Missing tests, CI or docs is an observation, not a judgment.
 
+From this skill's directory (user install:
+`~/.config/opencode/skills/what-did-my-ai-build/`):
+
 ```bash
-bash scripts/inventory.sh /path/to/repo
+bash <skill-dir>/scripts/inventory.sh /path/to/repo
 ```
 
 The script is read-only. It reports: git shape (commits, range, authors), files by

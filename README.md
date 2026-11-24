@@ -24,14 +24,15 @@ you already know them.
 Project-level (recommended when contributing to a repo):
 
 ```bash
-mkdir -p .opencode/skills
-cp -R what-did-my-ai-build .opencode/skills/
+mkdir -p .opencode/skills/what-did-my-ai-build
+rsync -a --exclude .git ./ .opencode/skills/what-did-my-ai-build/
 ```
 
 User-level (available in every session):
 
 ```bash
-cp -R what-did-my-ai-build ~/.config/opencode/skills/
+mkdir -p ~/.config/opencode/skills/what-did-my-ai-build
+rsync -a --exclude .git ./ ~/.config/opencode/skills/what-did-my-ai-build/
 ```
 
 Then just ask, in any session:
