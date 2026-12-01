@@ -1,7 +1,28 @@
 # Fiches de listing — Agensi.io
 
-Brouillon prêt à coller dans `/dashboard/submit`. Deux fiches : l'édition gratuite
-(`what-did-my-ai-build`) et l'édition payante (`what-did-my-ai-build-pro`).
+## Statut (2026-12-01)
+
+Édition gratuite **soumise via le connecteur Agensi**, en attente de revue (24–48 h) :
+
+- Fiche : <https://agensi.io/skills/what-did-my-ai-build-read-only-ai-code-audit>
+- Identifiant : `325ea548-9487-47dc-ad0b-5998078c0f72`
+- Slug : `what-did-my-ai-build-read-only-ai-code-audit`
+- Version : 1.2.0, prix : Free, 4 fichiers, 12 Ko
+- Statut : `pending` (scan de sécurité + revue)
+
+Deux constats à retenir pour la suite :
+
+1. **Le paquet MCP n'accepte que du texte** avec une extension connue (`.md`, `.txt`,
+   `.sh`, `.json`…). `LICENSE` sans extension est refusé : soit on le renomme
+   `LICENSE.md` dans le paquet, soit on passe par l'upload web pour les binaires.
+2. **Payouts non connectés** → l'édition payante est impossible pour l'instant
+   (`can_publish_paid: false`). Il faudra brancher Stripe dans le dashboard avant de
+   soumettre la fiche Pro.
+
+---
+
+Brouillon de référence pour les deux fiches : édition gratuite
+(`what-did-my-ai-build`) et édition payante (`what-did-my-ai-build-pro`).
 
 Rappel de contrainte Agensi : le `name` du frontmatter doit être identique au nom du
 dossier racine du zip. C'est le cas des deux paquets produits par
