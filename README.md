@@ -21,7 +21,13 @@ you already know them.
 
 ## Install
 
-Project-level (recommended when contributing to a repo):
+From GitHub:
+
+```bash
+git clone https://github.com/Hash8395/what-did-my-ai-build.git
+```
+
+Project-level (recommended when contributing to a repo), from inside the clone:
 
 ```bash
 mkdir -p .opencode/skills/what-did-my-ai-build

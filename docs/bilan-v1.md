@@ -110,4 +110,5 @@ de tout le reste, même quand l'analyse est bonne.
 2. Tester sur un second dépôt dont l'historique est connu, pour valider la phase « reconstituer ».
 3. Ajouter, seulement si l'usage le justifie, une annexe « sécurité » et une annexe
    « dépendances » dans `references/`.
-4. Publier le dépôt GitHub avec la démo et un exemple de sortie.
+4. ~~Publier le dépôt GitHub avec la démo et un exemple de sortie.~~ Fait le 2026-12-01 :
+   <https://github.com/Hash8395/what-did-my-ai-build> (public, MIT).
