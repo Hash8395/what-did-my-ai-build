@@ -1,7 +1,9 @@
 # Bilan V1 — What Did My AI Build?
 
-Date : 2026-11-24
-Périmètre : première version du skill, telle que définie dans le brief de démarrage.
+Version : 1.1.0
+Date : 2026-11-24 (mise à jour V1.1 le 2026-11-24)
+Périmètre : première version du skill, telle que définie dans le brief de démarrage,
+puis correctif V1.1 sur la règle « les chiffres sont des preuves ».
 
 ## Ce qui est livré
 

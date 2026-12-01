@@ -105,7 +105,7 @@ See `examples/demo-walkthrough.md` for the expected observations and the evidenc
 
 ## Roadmap
 
-- [ ] V1 — portable skill, read-only analysis, evidence model, short synthesis
+- [x] V1 — portable skill, read-only analysis, evidence model, short synthesis
 - [ ] Professional edition — restitutions for managers, directions and clients
 - [ ] Optional annexes: security review, dependency report, onboarding plan
 - [ ] Multi-agent trace ingestion (OpenCode, Claude Code, Codex)
