@@ -1,14 +1,17 @@
 # Fiches de listing — Agensi.io
 
-## Statut (2026-12-01)
+## Statut (2026-12-02)
 
-Édition gratuite **soumise via le connecteur Agensi**, en attente de revue (24–48 h) :
+Édition gratuite **EN LIGNE** sur Agensi :
 
 - Fiche : <https://agensi.io/skills/what-did-my-ai-build-read-only-ai-code-audit>
 - Identifiant : `325ea548-9487-47dc-ad0b-5998078c0f72`
 - Slug : `what-did-my-ai-build-read-only-ai-code-audit`
 - Version : 1.2.0, prix : Free, 4 fichiers, 12 Ko
-- Statut : `pending` (scan de sécurité + revue)
+- Statut : `live`, scan de sécurité : `approved`
+- Page publique vérifiée en HTTP 200 le 2026-12-02
+
+Soumis le 2026-12-01, validé dans les 24 h.
 
 Deux constats à retenir pour la suite :
 
