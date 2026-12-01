@@ -1,7 +1,7 @@
 # Bilan V1 — What Did My AI Build?
 
-Version : 1.1.0
-Date : 2026-11-24 (mise à jour V1.1 le 2026-11-24)
+Version : 1.2.0
+Date : 2026-11-24 (mise à jour V1.1 le 2026-11-24, V1.2 le 2026-12-01)
 Périmètre : première version du skill, telle que définie dans le brief de démarrage,
 puis correctif V1.1 sur la règle « les chiffres sont des preuves ».
 
@@ -95,6 +95,13 @@ Correctif appliqué en **V1.1** :
 
 Leçon : un audit crédible n'est pas un audit plausible. Un seul chiffre faux fait douter
 de tout le reste, même quand l'analyse est bonne.
+
+## Évolutions
+
+- **1.2.0 (2026-12-01)** — repli inline de l'inventaire, pour les environnements où le
+  skill est livré sans fichiers écrits sur disque (marketplaces, connecteurs MCP) ;
+  `scripts/build-package.sh` qui produit les zips distribuables dans `dist/` ;
+  `docs/agensi-listing.md` avec les fiches de listing prêtes à coller.
 
 ## Limites connues
 

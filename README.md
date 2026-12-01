@@ -86,11 +86,13 @@ No global quality score, no invented history, no guessing at who wrote what.
 ```
 SKILL.md                        the skill itself
 scripts/inventory.sh            read-only repository inventory
+scripts/build-package.sh        builds the distributable zips in dist/
 references/evidence-format.md   levels, proof format, phrasing rules
 references/output-template.md   the 1–2 page synthesis template
 examples/demo/                  small non-sensitive project for the walkthrough
 examples/demo-walkthrough.md    expected findings on the demo (test scenario)
 docs/bilan-v1.md                what V1 delivers, what was tested, limits
+docs/agensi-listing.md          marketplace listings (free + pro), ready to paste
 ```
 
 ## Demo

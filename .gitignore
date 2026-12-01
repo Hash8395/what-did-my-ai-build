@@ -10,3 +10,6 @@ coverage/
 .env
 .env.local
 .env.*.local
+
+# Build artefacts
+dist/

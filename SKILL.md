@@ -4,8 +4,8 @@ description: Interactive, read-only audit that reconstructs what an AI agent (or
 license: MIT
 compatibility: opencode
 metadata:
-  version: 1.1.0
-  updated: 2026-11-24
+  version: 1.2.0
+  updated: 2026-12-01
   audience: developers, tech leads, managers, clients
   mode: read-only
 ---
@@ -77,7 +77,28 @@ bash <skill-dir>/scripts/inventory.sh /path/to/repo
 
 The script is read-only. It reports: git shape (commits, range, authors), files by
 language, manifests, CI, tests, docs, secret-looking filenames, TODO/FIXME counts,
-largest files. Then read the few files that matter:
+largest files.
+
+If the script is not available — for example when the skill is delivered through a
+marketplace or an MCP connector that loads files into context without writing them to
+disk — run the same read-only inventory yourself with these commands, one at a time:
+
+```bash
+git rev-parse --abbrev-ref HEAD; git rev-list --count HEAD
+git log --reverse --format=%cs | head -1; git log -1 --format=%cs
+git shortlog -sn --all | head -5
+git ls-files | wc -l
+git ls-files | sed 's/.*\///' | awk -F. 'NF>1{print $NF}' | sort | uniq -c | sort -rn | head -15
+git ls-files | grep -Eci '(^|/)(tests?|spec|__tests__)/|(_test\.|\.test\.|\.spec\.)'
+git ls-files | grep -ci '\.md$'
+git grep -nE 'TODO|FIXME|HACK|XXX' | wc -l
+ls package.json go.mod Cargo.toml pyproject.toml requirements.txt composer.json Gemfile 2>/dev/null
+ls Dockerfile docker-compose.yml Makefile .github/workflows 2>/dev/null
+```
+
+Same rules apply: read-only, no install, no network, no secret value ever printed.
+
+Then read the few files that matter:
 
 - `README*`, `docs/`, `AGENTS.md`, `CLAUDE.md`, ADRs, PRD, issues export
 - manifests: `package.json`, `go.mod`, `Cargo.toml`, `pyproject.toml`,
