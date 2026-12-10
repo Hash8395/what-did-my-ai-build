@@ -21,13 +21,55 @@ you already know them.
 
 ## Install
 
-From GitHub:
+### From GitHub (any agent)
 
 ```bash
 git clone https://github.com/Hash8395/what-did-my-ai-build.git
 ```
 
-Project-level (recommended when contributing to a repo), from inside the clone:
+### OpenCode (user-level, available in every session)
+
+```bash
+mkdir -p ~/.config/opencode/skills/what-did-my-ai-build
+rsync -a --exclude .git ./ ~/.config/opencode/skills/what-did-my-ai-build/
+```
+
+### Claude Code (global)
+
+```bash
+mkdir -p ~/.claude/skills/what-did-my-ai-build
+rsync -a --exclude .git ./ ~/.claude/skills/what-did-my-ai-build/
+```
+
+### Claude Code (project-scoped, overrides global)
+
+```bash
+mkdir -p .claude/skills/what-did-my-ai-build
+rsync -a --exclude .git ./ .claude/skills/what-did-my-ai-build/
+```
+
+### Codex / Cursor / Gemini (shared `.agents/skills/`)
+
+```bash
+mkdir -p .agents/skills/what-did-my-ai-build
+rsync -a --exclude .git ./ .agents/skills/what-did-my-ai-build/
+```
+
+### From Agensi marketplace (Claude Code, Codex, Cursor, etc.)
+
+```bash
+# Free edition
+mkdir -p ~/.claude/skills && curl -sL https://www.agensi.io/api/install/what-did-my-ai-build-read-only-ai-code-audit | tar xz -C ~/.claude/skills/
+```
+
+Then just ask, in any session:
+
+- "What did my AI build here?"
+- "Aide-moi à comprendre ce projet, je ne l'ai pas écrit."
+- "Vérifie ce qui est vraiment implémenté avant ma démo."
+- "Prépare-moi à expliquer ce produit à mon manager."
+
+The skill triggers on the description; no command to memorize.t-level (recommended when contributing to a repo), from inside the clone:
 
 ```bash
 mkdir -p .opencode/skills/what-did-my-ai-build
@@ -113,10 +155,19 @@ See `examples/demo-walkthrough.md` for the expected observations and the evidenc
 
 ## Roadmap
 
+See `docs/roadmap.md` for the complete, living roadmap.
+
+High-level status:
+
 - [x] V1 — portable skill, read-only analysis, evidence model, short synthesis
-- [ ] Professional edition — restitutions for managers, directions and clients
-- [ ] Optional annexes: security review, dependency report, onboarding plan
-- [ ] Multi-agent trace ingestion (OpenCode, Claude Code, Codex)
+- [x] V1.1 — evidence counting rules (numbers = proofs)
+- [x] V1.2 — inline inventory, packaging, Agensi free edition published
+- [x] V1.2.1 — multi-agent compatibility (Claude Code, Codex, Cursor, Gemini), `allowed-tools`, `LICENSE.md`
+- [ ] Professional edition — publish on Agensi (blocked on Stripe Connect)
+- [ ] Optional annexes: security review, dependency report, onboarding plan, question bank, anti-drift
+- [ ] Multi-agent trace ingestion (standardize detection patterns)
+- [ ] GitHub Release v1.2.1 with assets
+- [ ] Agensi free edition update to 1.2.1
 
 ## License
 

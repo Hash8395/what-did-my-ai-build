@@ -2,12 +2,13 @@
 name: what-did-my-ai-build
 description: Interactive, read-only audit that reconstructs what an AI agent (or another person) actually built in a repository — real features vs claimed ones, architecture, decisions, tests, security surfaces and risks — with an explicit evidence level for every claim, ending in a short handover summary and action plan. Use when the user asks "what did my AI build", "qu'est-ce que mon IA a construit", to understand, audit or reverse-engineer a vibe-coded project, to take over a codebase they did not write, to verify what is really implemented before a demo/handover/interview, or to prepare explaining and defending a project to a team, a manager or a client.
 license: MIT
-compatibility: opencode
+compatibility: claude-code, codex, cursor, opencode, gemini
 metadata:
-  version: 1.2.0
-  updated: 2026-12-01
+  version: 1.2.1
+  updated: 2026-12-10
   audience: developers, tech leads, managers, clients
   mode: read-only
+allowed-tools: Bash Read Glob Grep
 ---
 
 # What Did My AI Build?

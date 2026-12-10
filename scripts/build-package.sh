@@ -28,7 +28,7 @@ rm -f "$DIST/what-did-my-ai-build-$VERSION.zip"
 # name of the SKILL must match the parent folder name.
 FREE_STAGE="$STAGE/what-did-my-ai-build"
 mkdir -p "$FREE_STAGE/scripts"
-cp SKILL.md LICENSE "$FREE_STAGE/"
+cp SKILL.md LICENSE.md "$FREE_STAGE/"
 cp -R references "$FREE_STAGE/"
 # Only the runtime script ships; the packaging script is dev-only.
 cp scripts/inventory.sh "$FREE_STAGE/scripts/"

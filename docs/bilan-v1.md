@@ -1,9 +1,11 @@
 # Bilan V1 — What Did My AI Build?
 
-Version : 1.2.0
-Date : 2026-11-24 (mise à jour V1.1 le 2026-11-24, V1.2 le 2026-12-01)
+Version : 1.2.1
+Date : 2026-11-24 (mise à jour V1.1 le 2026-11-24, V1.2 le 2026-12-01, V1.2.1 le 2026-12-10)
 Périmètre : première version du skill, telle que définie dans le brief de démarrage,
-puis correctif V1.1 sur la règle « les chiffres sont des preuves ».
+puis correctif V1.1 sur la règle « les chiffres sont des preuves », puis compatibilité multi-agent V1.2.1.
+
+**Roadmap complète** : voir `docs/roadmap.md`.
 
 ## Ce qui est livré
 

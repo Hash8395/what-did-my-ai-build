@@ -1,8 +1,8 @@
 # Fiches de listing — Agensi.io
 
-## Statut (2026-12-02)
+## Statut (2026-12-10)
 
-Édition gratuite **EN LIGNE** sur Agensi :
+Édition gratuite **EN LIGNE** sur Agensi (version 1.2.0) :
 
 - Fiche : <https://agensi.io/skills/what-did-my-ai-build-read-only-ai-code-audit>
 - Identifiant : `325ea548-9487-47dc-ad0b-5998078c0f72`
@@ -13,11 +13,18 @@
 
 Soumis le 2026-12-01, validé dans les 24 h.
 
+**Version 1.2.1 prête** (ce repo) — corrections :
+- `LICENSE` → `LICENSE.md` (fix paquet MCP)
+- `compatibility` élargi : `claude-code, codex, cursor, opencode, gemini`
+- `allowed-tools` ajouté : `Bash Read Glob Grep`
+- Version bumpée dans SKILL.md
+
+Prochaine soumission Agensi : mettre à jour la fiche gratuite vers 1.2.1, puis soumettre l'édition Pro une fois Stripe connecté.
+
 Deux constats à retenir pour la suite :
 
 1. **Le paquet MCP n'accepte que du texte** avec une extension connue (`.md`, `.txt`,
-   `.sh`, `.json`…). `LICENSE` sans extension est refusé : soit on le renomme
-   `LICENSE.md` dans le paquet, soit on passe par l'upload web pour les binaires.
+   `.sh`, `.json`…). `LICENSE` sans extension est refusé → **corrigé** : `LICENSE.md` dans le zip 1.2.1.
 2. **Payouts non connectés** → l'édition payante est impossible pour l'instant
    (`can_publish_paid: false`). Il faudra brancher Stripe dans le dashboard avant de
    soumettre la fiche Pro.
@@ -35,8 +42,8 @@ dossier racine du zip. C'est le cas des deux paquets produits par
 
 ## 1. Édition gratuite
 
-**Fichier à envoyer** : `dist/what-did-my-ai-build-1.2.0.zip`
-Contenu : `what-did-my-ai-build/SKILL.md`, `references/`, `scripts/`, `LICENSE`.
+**Fichier à envoyer** : `dist/what-did-my-ai-build-1.2.1.zip`
+Contenu : `what-did-my-ai-build/SKILL.md`, `references/`, `scripts/`, `LICENSE.md`.
 
 **Titre** (58 caractères)
 
@@ -230,14 +237,17 @@ abonnement — rien à maintenir côté acheteur.
 
 ---
 
-## 3. Checklist avant soumission
+## 3. Checklist avant soumission (v1.2.1)
 
-- [ ] Compte Agensi créé avec une adresse dédiée (pas l'adresse principale).
-- [ ] `bash scripts/build-package.sh` exécuté, contenu du zip vérifié (`unzip -l`).
-- [ ] `name` du frontmatter == nom du dossier racine du zip.
-- [ ] Aucun `.env`, `.DS_Store`, `node_modules`, fichier de démo dans le zip.
-- [ ] Fiche gratuite publiée d'abord, lien GitHub dans la description.
-- [ ] Fiche payante soumise ensuite, sans mention de prix dans le texte.
+- [x] `bash scripts/build-package.sh` exécuté, contenu du zip vérifié (`unzip -l`).
+- [x] `name` du frontmatter == nom du dossier racine du zip (`what-did-my-ai-build`).
+- [x] Aucun `.env`, `.DS_Store`, `node_modules`, fichier de démo dans le zip.
+- [x] `LICENSE.md` avec extension (fix MCP).
+- [x] `compatibility` multi-agent + `allowed-tools` dans SKILL.md.
+- [ ] Fiche gratuite mise à jour vers 1.2.1 sur Agensi (upload nouveau zip).
+- [ ] Lien GitHub dans la description Agensi.
+- [ ] Stripe Connect configuré dans dashboard Agensi.
+- [ ] Fiche payante soumise (pro-1.0.0.zip), sans mention de prix dans le texte.
 - [ ] Pas de KYC / payout activé tant que la version payante n'est pas validée.
 - [ ] Lien d'affiliation agensi non utilisé pour ses propres liens (à vérifier).
 

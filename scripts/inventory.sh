@@ -20,7 +20,7 @@ cd "$REPO" || exit 1
 REPO_ABS="$(pwd)"
 
 is_git=0
-[ -d .git ] && is_git=1
+git rev-parse --git-dir >/dev/null 2>&1 && is_git=1
 
 EXCLUDE_DIRS=(
   .git node_modules vendor dist build target .venv venv __pycache__
